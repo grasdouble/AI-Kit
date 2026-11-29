@@ -5,7 +5,7 @@
 3. Validate script inputs and report actionable errors for invalid or unsupported inputs. Do not silently guess or substitute values.
 4. Prefer dependencies and runtime patterns already used by the repository or available in the skill's runtime. Avoid adding a dependency when the available runtime suffices. Follow existing script language and packaging conventions rather than imposing a new one.
 5. When applicable, validate scripts against representative success and invalid-input or failure cases. Ensure the instructions' examples and invocation paths match the bundled scripts.
-
+6. When adding, updating, or reviewing a skill, maximize determinism in its behavior and outputs. Make variable inputs and decision points explicit; use stable ordering and fixed defaults only where the task contract permits; avoid relying on ambient state, implicit assumptions, uncontrolled randomness, or unpinned external behavior. Where variability is required, define its allowed bounds and make the choice reproducible or reviewable. Validate representative runs for consistent outcomes, including relevant boundary and failure cases; document any unavoidable sources of variability and their effect.
 ## Repository examples
 
 - [`skills/github-project-management/SKILL.md`](skills/github-project-management/SKILL.md) documents a concise bundled wrapper, its prerequisites, invocation, supported operations, and examples.
